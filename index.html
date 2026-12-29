@@ -8,9 +8,9 @@
 <meta property="og:url" content="https://pontocantado.vozdosguardioes.online/">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--fundo:#2a040d;--rubi:#570817;--sangue:#8f0a24;--ouro:#f0c25e;--creme:#fff1de;--linha:#a8485a}
+:root{--fundo:#12060a;--rubi:#2b0a12;--sangue:#4a0e1c;--ouro:#d9a94f;--ouro-claro:#f3d492;--creme:#f7ead8;--linha:#6e3542}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-body{font:19px/1.7 Lora,Georgia,serif;background:var(--fundo);color:var(--creme);padding-bottom:84px}
+body{font:19px/1.7 Lora,Georgia,serif;background:var(--fundo);color:var(--creme);padding-bottom:72px}
 section{padding:44px 22px;max-width:660px;margin:auto}
 h1,h2,h3,.frase{font-family:'Playfair Display',Georgia,serif;line-height:1.2;text-wrap:balance}
 h2{font-size:30px;color:var(--ouro);margin-bottom:16px}h3{font-size:23px;color:var(--ouro)}
@@ -22,7 +22,7 @@ p{margin-top:12px}
 .btn{display:block;text-align:center;background:var(--ouro);color:var(--fundo);text-decoration:none;font-weight:700;padding:17px;border-radius:40px;margin-top:22px;font-size:19px}
 .btn:active{transform:scale(.99)}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--creme);outline-offset:3px}
-.faixa{background:linear-gradient(180deg,var(--rubi),#430612)}
+.faixa{background:linear-gradient(180deg,var(--rubi),#1a070d)}
 audio{width:100%;margin-top:10px}
 .amostra{padding:18px 0;border-bottom:1px solid var(--linha)}
 .amostra p{margin-top:2px;font-style:italic;opacity:.92}
@@ -35,18 +35,18 @@ audio{width:100%;margin-top:10px}
 .passo{display:flex;gap:14px;align-items:flex-start}
 .num{flex:0 0 40px;height:40px;border-radius:50%;background:var(--ouro);color:var(--fundo);font-weight:700;display:grid;place-items:center;font-family:'Playfair Display',serif}
 .grade{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
-.entidade{border-radius:14px;overflow:hidden;border:1px solid rgba(240,194,94,.35);background:#1d0208}
+.entidade{border-radius:14px;overflow:hidden;border:1px solid rgba(240,194,94,.35);background:#0d0407}
 .entidade img{width:100%;aspect-ratio:1/1.15;object-fit:cover;object-position:top;display:block}
 .entidade figcaption{padding:10px 12px;font-family:'Playfair Display',serif;color:var(--ouro);font-size:18px;text-align:center}
 .oferta{border:1px solid var(--linha);border-radius:16px;padding:24px;margin-top:20px;background:rgba(255,241,222,.04)}
-.destaque{border:2px solid var(--ouro);background:linear-gradient(180deg,var(--sangue),#5c0718)}
+.destaque{border:2px solid var(--ouro);background:linear-gradient(180deg,var(--sangue),#2b0a12)}
 .selo{display:inline-block;background:var(--ouro);color:var(--fundo);font-weight:700;border-radius:20px;padding:3px 14px;font-size:15px;margin-bottom:10px}
 .preco{font:700 54px 'Playfair Display',serif;color:var(--ouro);line-height:1.1}
 .oferta img{width:100%;border-radius:12px;margin-top:16px}
 details{border-bottom:1px solid var(--linha);padding:15px 0}summary{cursor:pointer;font-weight:600}
 .frase{font-style:italic;font-size:28px;color:var(--ouro);margin-top:34px;text-align:center}
-.barra{position:fixed;left:0;right:0;bottom:0;background:rgba(42,4,13,.96);border-top:1px solid var(--linha);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:10}
-.barra a{display:block;max-width:620px;margin:auto;text-align:center;background:var(--ouro);color:var(--fundo);font-weight:700;text-decoration:none;padding:15px;border-radius:40px}
+.barra{position:fixed;left:0;right:0;bottom:0;padding:0 18px calc(14px + env(safe-area-inset-bottom));z-index:10;pointer-events:none}
+.barra a{pointer-events:auto;display:block;max-width:340px;margin:auto;text-align:center;background:linear-gradient(180deg,var(--ouro-claro),var(--ouro));color:#241203;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:40px;font-size:16px;box-shadow:0 6px 22px rgba(0,0,0,.55)}
 footer{text-align:center;font-size:15px;padding:28px 22px;opacity:.85}
 @media(min-width:700px){.grade{grid-template-columns:repeat(4,1fr)}}
 </style></head><body>
@@ -147,5 +147,5 @@ footer{text-align:center;font-size:15px;padding:28px 22px;opacity:.85}
 </section>
 
 <footer>Voz dos Guardiões · Produto digital · Feito com fé e respeito</footer>
-<div class="barra"><a href="#oferta">Quero meu ponto · a partir de R$67</a></div>
+<div class="barra"><a href="#oferta">Quero meu ponto</a></div>
 </body></html>
